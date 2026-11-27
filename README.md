@@ -69,7 +69,7 @@ python --version
 ### 2. Clone the Repository
 
 ```powershell
-git clone https://github.com/YOUR_GITHUB_USERNAME/Smart-Student-Budget-Planner.git
+git clone https://github.com/AyushDey10/Smart-Student-Budget-Planner.git
 ```
 
 ### 3. Open the Project Directory
@@ -276,7 +276,7 @@ Possible improvements include:
 
 ## GitHub Repository
 
-[Smart Student Budget Planner and Expense Analyzer](https://github.com/YOUR_GITHUB_USERNAME/Smart-Student-Budget-Planner)
+[Smart Student Budget Planner and Expense Analyzer](https://github.com/AyushDey10/Smart-Student-Budget-Planner)
 
 ## Acknowledgements
 
