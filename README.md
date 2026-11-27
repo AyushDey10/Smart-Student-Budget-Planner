@@ -126,34 +126,28 @@ The application performs the following calculations.
 Total expenditure is calculated by adding the recorded expenses for the current month.
 
 \[
-\text{Total Expenses}=\sum \text{Expense Amounts}
+Total Expenses=sum of Expense Amounts
 \]
 
 **2. Remaining Budget**
 
 \[
-\text{Remaining Budget}=\text{Monthly Budget}-\text{Total Expenses}
+Remaining Budget=Monthly Budget-Total Expenses
 \]
 
 **3. Budget Utilization**
 
-\[
-\text{Budget Utilization}=
-\frac{\text{Total Expenses}}{\text{Monthly Budget}}\times100
+\[Budget Utilization=(Total Expenses)/(Monthly Budget)*100
 \]
 
 **4. Average Daily Spending**
 
-\[
-\text{Average Daily Spending}=
-\frac{\text{Total Expenses}}{\text{Current Day of Month}}
+\[Average Daily Spending=(Total Expenses)/(Current Day of Month)
 \]
 
 **5. Monthly Expenditure Projection**
 
-\[
-\text{Projected Expenditure}=
-\text{Average Daily Spending}\times\text{Days in Month}
+\[Projected Expenditure=(Average Daily Spending)*(Days in Month)
 \]
 
 ## Budget Alert System
@@ -276,7 +270,7 @@ Possible improvements include:
 
 ## GitHub Repository
 
-[Smart Student Budget Planner and Expense Analyzer](https://github.com/AyushDey10/Smart-Student-Budget-Planner)
+[Smart Student Budget Planner and Expense Analyzer](https://github.com/YOUR_GITHUB_USERNAME/Smart-Student-Budget-Planner)
 
 ## Acknowledgements
 
