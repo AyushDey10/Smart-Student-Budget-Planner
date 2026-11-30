@@ -270,7 +270,7 @@ Possible improvements include:
 
 ## GitHub Repository
 
-[Smart Student Budget Planner and Expense Analyzer](https://github.com/YOUR_GITHUB_USERNAME/Smart-Student-Budget-Planner)
+[Smart Student Budget Planner and Expense Analyzer](https://github.com/AyushDey10/Smart-Student-Budget-Planner)
 
 ## Acknowledgements
 
